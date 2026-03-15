@@ -1,0 +1,17 @@
+[
+  {"project_id": "proj_001", "trade": "excavation", "contractor": "Premier Excavation LLC", "amount": 45000, "date": "2024-08-15", "project_size": "large"},
+  {"project_id": "proj_001", "trade": "concrete", "contractor": "Concrete Masters Pro", "amount": 85000, "date": "2024-08-20", "project_size": "large"},
+  {"project_id": "proj_001", "trade": "electrical", "contractor": "Elite Electric Solutions", "amount": 65000, "date": "2024-09-01", "project_size": "large"},
+  {"project_id": "proj_002", "trade": "electrical", "contractor": "Precision Electrical", "amount": 28000, "date": "2024-09-10", "project_size": "medium"},
+  {"project_id": "proj_002", "trade": "HVAC", "contractor": "Climate Control Experts", "amount": 42000, "date": "2024-09-12", "project_size": "medium"},
+  {"project_id": "proj_003", "trade": "excavation", "contractor": "Premier Excavation LLC", "amount": 18000, "date": "2024-10-01", "project_size": "small"},
+  {"project_id": "proj_003", "trade": "concrete", "contractor": "Concrete Masters Pro", "amount": 32000, "date": "2024-10-05", "project_size": "small"},
+  {"project_id": "proj_003", "trade": "framing", "contractor": "Superior Framing Co", "amount": 55000, "date": "2024-10-15", "project_size": "small"},
+  {"project_id": "proj_001", "trade": "plumbing", "contractor": "Advanced Plumbing Systems", "amount": 38000, "date": "2024-08-25", "project_size": "large"},
+  {"project_id": "proj_002", "trade": "plumbing", "contractor": "Master Plumbers Inc", "amount": 22000, "date": "2024-09-18", "project_size": "medium"},
+  {"project_id": "proj_003", "trade": "electrical", "contractor": "Elite Electric Solutions", "amount": 24000, "date": "2024-10-20", "project_size": "small"},
+  {"project_id": "proj_001", "trade": "roofing", "contractor": "Crown Roofing Services", "amount": 72000, "date": "2024-09-05", "project_size": "large"},
+  {"project_id": "proj_002", "trade": "painting", "contractor": "Professional Painters", "amount": 15000, "date": "2024-09-25", "project_size": "medium"},
+  {"project_id": "proj_003", "trade": "HVAC", "contractor": "Climate Control Experts", "amount": 18500, "date": "2024-11-01", "project_size": "small"},
+  {"project_id": "proj_001", "trade": "framing", "contractor": "Superior Framing Co", "amount": 125000, "date": "2024-08-30", "project_size": "large"}
+]

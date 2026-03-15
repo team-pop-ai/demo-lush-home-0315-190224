@@ -1,0 +1,29 @@
+[
+  {
+    "id": "proj_001",
+    "name": "Oak Street Residential Complex",
+    "type": "residential_new",
+    "phase": "planning",
+    "specs": "3-story, 24 unit residential complex with underground parking. Modern design with sustainable materials.",
+    "required_trades": ["excavation", "concrete", "electrical", "plumbing", "HVAC", "framing", "roofing", "siding"],
+    "budget_range": "2800000-3200000"
+  },
+  {
+    "id": "proj_002", 
+    "name": "Downtown Office Renovation",
+    "type": "commercial_renovation",
+    "phase": "design",
+    "specs": "Complete renovation of 15,000 sq ft office space including new HVAC, electrical upgrades, and modern finishes.",
+    "required_trades": ["demolition", "electrical", "HVAC", "plumbing", "drywall", "painting", "flooring"],
+    "budget_range": "450000-550000"
+  },
+  {
+    "id": "proj_003",
+    "name": "Maple Avenue Custom Home",
+    "type": "residential_new",
+    "phase": "construction",
+    "specs": "4,200 sq ft luxury custom home with smart home integration, chef's kitchen, and 3-car garage.",
+    "required_trades": ["excavation", "concrete", "framing", "roofing", "electrical", "plumbing", "HVAC", "windows"],
+    "budget_range": "850000-950000"
+  }
+]

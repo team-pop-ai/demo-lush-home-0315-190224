@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lush Home Project Manager - Microsoft Teams</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="teams-container">
+        <!-- Header -->
+        <div class="teams-header">
+            <div class="header-left">
+                <div class="teams-logo">📋</div>
+                <span class="app-name">Microsoft Teams</span>
+                <span class="divider">|</span>
+                <span class="workspace-name">Lush Home Construction</span>
+            </div>
+            <div class="header-right">
+                <div class="user-info">
+                    <span class="user-name">Project Manager</span>
+                    <div class="user-avatar">PM</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="teams-body">
+            <!-- Sidebar -->
+            <div class="teams-sidebar">
+                <div class="sidebar-section">
+                    <h3>Teams</h3>
+                    <div class="team-item active">
+                        <div class="team-icon">🏗️</div>
+                        <span>Lush Home Projects</span>
+                    </div>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>Channels</h3>
+                    <div class="channel-list" id="channelList">
+                        <div class="channel-item active" data-channel="general">
+                            <span class="channel-hash">#</span>
+                            <span>General</span>
+                        </div>
+                        <div class="channel-item" data-channel="projects">
+                            <span class="channel-hash">#</span>
+                            <span>Active Projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="create-project-btn" id="createProjectBtn">
+                    ➕ Create New Project
+                </button>
+            </div>
+
+            <!-- Main Content -->
+            <div class="teams-main">
+                <div class="channel-header">
+                    <h2 id="channelTitle"># General</h2>
+                    <div class="channel-info">AI Project Manager Bot Active</div>
+                </div>
+
+                <div class="messages-container" id="messagesContainer">
+                    <div class="message ai-message">
+                        <div class="message-avatar">🤖</div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <span class="sender-name">Lush AI Assistant</span>
+                                <span class="message-time">Just now</span>
+                            </div>
+                            <div class="message-body">
+                                <p>Welcome to Lush Home's AI-powered project management! I can help you:</p>
+                                <ul>
+                                    <li>✨ Analyze project specs and identify required trades</li>
+                                    <li>📧 Generate and send RFP emails to subcontractors</li>
+                                    <li>📊 Compare quotes against historical pricing data</li>
+                                    <li>💰 Compile complete budget summaries</li>
+                                </ul>
+                                <p><strong>Click "Create New Project" to see AI automation in action!</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Dashboard (initially hidden) -->
+                <div class="project-dashboard" id="projectDashboard" style="display: none;">
+                    <div class="dashboard-header">
+                        <h3 id="projectTitle">Project Dashboard</h3>
+                        <div class="project-status" id="projectStatus">Initializing...</div>
+                    </div>
+                    
+                    <div class="dashboard-content">
+                        <div class="dashboard-section">
+                            <h4>📋 Project Analysis</h4>
+                            <div id="projectAnalysis" class="analysis-content">
+                                <div class="loading">Analyzing project requirements...</div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section">
+                            <h4>📧 RFP Status</h4>
+                            <div id="rfpStatus" class="status-content">
+                                <button id="sendRfpsBtn" class="action-btn" disabled>Send RFPs to Subcontractors</button>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section">
+                            <h4>📊 Quote Tracking</h4>
+                            <div id="quotesTable" class="quotes-content">
+                                <div class="no-data">No quotes received yet</div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section">
+                            <h4>💰 Budget Summary</h4>
+                            <div id="budgetSummary" class="budget-content">
+                                <button id="analyzeBudgetBtn" class="action-btn" disabled>Analyze & Compare Quotes</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Project Modal -->
+    <div class="modal" id="createProjectModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Create New Construction Project</h3>
+                <span class="close" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="createProjectForm">
+                    <div class="form-group">
+                        <label for="projectName">Project Name:</label>
+                        <input type="text" id="projectName" name="project_name" placeholder="e.g., Oak Street Residential Development" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectType">Project Type:</label>
+                        <select id="projectType" name="project_type" required>
+                            <option value="">Select type...</option>
+                            <option value="residential_new">New Residential</option>
+                            <option value="residential_renovation">Residential Renovation</option>
+                            <option value="commercial_new">New Commercial</option>
+                            <option value="commercial_renovation">Commercial Renovation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectSpecs">Project Specifications:</label>
+                        <textarea id="projectSpecs" name="project_specs" rows="6" placeholder="Describe the project scope, square footage, special requirements, materials, timeline, etc." required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn-secondary" id="cancelBtn">Cancel</button>
+                        <button type="submit" class="btn-primary" id="submitBtn">Create Project & Analyze with AI</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

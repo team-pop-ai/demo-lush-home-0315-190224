@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Premier Excavation LLC",
+    "trades": ["excavation", "site_prep"],
+    "contact": "mike@premierexcavation.com",
+    "rating": 4.8,
+    "avg_response_time": 2,
+    "preferred_status": true
+  },
+  {
+    "name": "Concrete Masters Pro",
+    "trades": ["concrete", "foundations"],
+    "contact": "info@concretemasters.com", 
+    "rating": 4.9,
+    "avg_response_time": 1,
+    "preferred_status": true
+  },
+  {
+    "name": "Elite Electric Solutions",
+    "trades": ["electrical"],
+    "contact": "jobs@eliteelectric.com",
+    "rating": 4.7,
+    "avg_response_time": 3,
+    "preferred_status": true
+  },
+  {
+    "name": "Advanced Plumbing Systems",
+    "trades": ["plumbing"],
+    "contact": "quotes@advancedplumbing.com",
+    "rating": 4.6,
+    "avg_response_time": 2,
+    "preferred_status": true
+  },
+  {
+    "name": "Climate Control Experts",
+    "trades": ["HVAC"],
+    "contact": "estimates@climateexperts.com",
+    "rating": 4.8,
+    "avg_response_time": 4,
+    "preferred_status": true
+  },
+  {
+    "name": "Superior Framing Co",
+    "trades": ["framing", "structural"],
+    "contact": "bids@superiorframing.com",
+    "rating": 4.5,
+    "avg_response_time": 3,
+    "preferred_status": false
+  },
+  {
+    "name": "Crown Roofing Services",
+    "trades": ["roofing"],
+    "contact": "roofing@crownservices.com",
+    "rating": 4.7,
+    "avg_response_time": 2,
+    "preferred_status": true
+  },
+  {
+    "name": "Precision Electrical",
+    "trades": ["electrical"], 
+    "contact": "work@precisionelectric.com",
+    "rating": 4.4,
+    "avg_response_time": 5,
+    "preferred_status": false
+  },
+  {
+    "name": "Master Plumbers Inc",
+    "trades": ["plumbing"],
+    "contact": "office@masterplumbers.com",
+    "rating": 4.3,
+    "avg_response_time": 6,
+    "preferred_status": false
+  },
+  {
+    "name": "Professional Painters",
+    "trades": ["painting"],
+    "contact": "paint@propaint.com",
+    "rating": 4.6,
+    "avg_response_time": 3,
+    "preferred_status": true
+  }
+]

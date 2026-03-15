@@ -1,0 +1,30 @@
+{
+  "excavation": {
+    "subject": "RFP: Excavation Services - {project_name}",
+    "body": "We are requesting a detailed quote for excavation services for {project_name}. Please include site preparation, grading, and utility trenching as specified in the attached drawings. Quote deadline: {deadline}"
+  },
+  "concrete": {
+    "subject": "RFP: Concrete Work - {project_name}",
+    "body": "We need a comprehensive quote for all concrete work including foundations, slabs, and structural elements for {project_name}. Please provide material and labor breakdown. Response needed by: {deadline}"
+  },
+  "electrical": {
+    "subject": "RFP: Electrical Installation - {project_name}",
+    "body": "Requesting detailed electrical quote for {project_name}. Scope includes rough-in, service panel, outlets, lighting, and code compliance. Please submit quote by: {deadline}"
+  },
+  "plumbing": {
+    "subject": "RFP: Plumbing Services - {project_name}",
+    "body": "We need a detailed plumbing quote for {project_name} including rough-in, fixtures, water service, and sewer connections. Please respond by: {deadline}"
+  },
+  "HVAC": {
+    "subject": "RFP: HVAC System - {project_name}",
+    "body": "Requesting quote for complete HVAC system design and installation for {project_name}. Include equipment, ductwork, and controls. Deadline: {deadline}"
+  },
+  "framing": {
+    "subject": "RFP: Framing Services - {project_name}",
+    "body": "We need a comprehensive framing quote for {project_name} including lumber, labor, and hardware. Please provide detailed breakdown by: {deadline}"
+  },
+  "roofing": {
+    "subject": "RFP: Roofing Installation - {project_name}",
+    "body": "Requesting detailed roofing quote for {project_name}. Include materials, labor, flashing, and gutters. Response needed by: {deadline}"
+  }
+}
